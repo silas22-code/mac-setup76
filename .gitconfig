@@ -1,0 +1,6 @@
+[user]
+	name = Silas Aguilera
+	email = silas22-code@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
